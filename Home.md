@@ -1,0 +1,1 @@
+Project FB-RM, Formal Bear - Random Map, began February 28, 2015 by the architect Caleb Zarko. Caleb Zarko started the project to test his theorized game play mechanic called random immersion (check the random immersion page for more information).
